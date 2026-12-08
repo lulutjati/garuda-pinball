@@ -16,8 +16,8 @@ completed before the opening, so its transcripts fail
 in that build's BOUNTY.md alone — its `game/src/*.js` and `main.ts`
 were never opened or copied.
 
-Local repo commit: `9b5a946…` (code commit `ca38a53…`, as checked;
-this file added on top — no game files changed after the check).
+Checked commit: `ca38a53…` (the code, as verified below); HEAD also
+carries this BOUNTY.md on top — no game files changed after the check.
 Build agent_id: `bae89e71-089c-4be3-b4ac-cd337132b1a8`
 (session began 2026-12-08 16:05 UTC, after the 16:00 UTC opening).
 
