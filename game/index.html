@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garuda Pinball — a volcano-island table</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0d0817; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #game { display: block; width: min(720px, 100vw); height: min(1200px, 92vh); }
+  #status { color: #b9a8d8; font: 13px sans-serif; padding: 6px 0 0; text-align: center; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<p id="status">Garuda Pinball — press Enter to play</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
